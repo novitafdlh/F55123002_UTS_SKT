@@ -1,0 +1,16 @@
+{
+  "name": "geometry-system",
+  "version": "1.0.0",
+  "main": "api_server.js",
+  "type": "module",
+  "scripts": {
+    "start:grpc": "node grpc_server.js",
+    "start:api": "node api_server.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.0",
+    "@grpc/proto-loader": "^0.7.15",
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0"
+  }
+}
